@@ -1,0 +1,23 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+app/build/
+app/release/
+
+# Android platform-tools unpacked into the project folder: not ours, and large.
+*platform-tools*/
+
+# Local working notes, not part of the project
+/CLAUDE.md
+/ISSUES.md
+/PROGRESS.md
+/ROADMAP.md
+/minimalist-phone-*.md
+/unplugg-reference-analysis.md
