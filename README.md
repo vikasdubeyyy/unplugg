@@ -6,7 +6,7 @@ willpower. No icons, no wallpaper, no grid: a clock and a list of names on a bla
 ![Unplugg: the home screen with a clock and three pinned apps, beside the Features list](docs/screenshot.webp)
 
 I built it for my own phone and install it by sideloading. It is not on the Play Store, and I have
-only tested it on a Samsung phone running Android 13.
+only tested it on a Samsung phone running Android 16.
 
 ## Features
 
