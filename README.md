@@ -70,7 +70,7 @@ Key mechanisms:
 
 ## Setup
 
-Build and install (JDK 17 and the Android SDK; Android 12 or newer on the phone):
+Build and install (JDK 25 and the Android SDK; Android 12 or newer on the phone):
 
 ```bash
 ./gradlew :app:installDebug
