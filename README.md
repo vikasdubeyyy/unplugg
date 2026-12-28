@@ -3,12 +3,12 @@
 A text-only Android launcher that makes the phone calmer through deliberate friction instead of
 willpower. No icons, no wallpaper, no grid: a clock and a list of names on a black screen.
 
-![Unplugg: the home screen with a clock and three pinned apps, beside the Features list](docs/screenshot.webp)
-
 I built it for my own phone and install it by sideloading. It is not on the Play Store, and I have
 only tested it on a Samsung phone running Android 16.
 
-## Features
+![Unplugg: the home screen with a clock and three pinned apps, beside the Features list](docs/screenshot.webp)
+
+## What it does
 
 ### Home
 - **Text-only launcher** — replaces the system home screen. Clock, date, and a plain list of app
@@ -44,9 +44,13 @@ only tested it on a Samsung phone running Android 16.
 - **Focus streak** — consecutive completed days under your goal.
 - **Daily snapshots** persisted just after midnight, recording totals the system can't reconstruct.
 
----
+## Privacy and permissions
 
-## Tech
+The app asks for powerful permissions: it can see which app is in front, read notifications and, for
+Monochrome Mode, change secure settings. It has no `INTERNET` permission, so it cannot send any
+of that itself (Android's own device backup may copy the app's data). Read the code before granting them, as you should with any sideloaded app.
+
+## How it fits together
 
 Kotlin · Jetpack Compose · MVVM + Repository · Hilt · Room · DataStore · WorkManager
 
@@ -66,9 +70,7 @@ Key mechanisms:
 - **Usage data** comes from `UsageStatsManager`; the permission is checked via `AppOpsManager`,
   since `PACKAGE_USAGE_STATS` is special-access and invisible to `checkSelfPermission`.
 
----
-
-## Setup
+## Run it
 
 Build and install (JDK 25 and the Android SDK; Android 12 or newer on the phone):
 
@@ -95,12 +97,6 @@ Then set Unplugg as your home app: Settings → Apps → Default apps → Home a
 ---
 
 `tools/setup-device.ps1` (PowerShell) sets the grants that ADB can set.
-
-## Privacy and permissions
-
-The app asks for powerful permissions: it can see which app is in front, read notifications and, for
-Monochrome Mode, change secure settings. It has no `INTERNET` permission, so it cannot send any
-of that itself (Android's own device backup may copy the app's data). Read the code before granting them, as you should with any sideloaded app.
 
 ## Tests
 
