@@ -8,12 +8,6 @@ only tested it on a Samsung phone running Android 16.
 
 ![Unplugg: the home screen with a clock and three pinned apps, beside the Features list](docs/screenshot.webp)
 
-<p>
-  <img src="docs/screenshots/home.webp" width="240" alt="Home screen with the clock before any app is pinned">
-  <img src="docs/screenshots/features.webp" width="240" alt="Features list">
-  <img src="docs/screenshots/setup.webp" width="240" alt="Setup screen listing the permissions">
-</p>
-
 ## What it does
 
 ### Home
