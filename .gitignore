@@ -8,6 +8,11 @@
 .externalNativeBuild
 .cxx
 *.apk
+
+# Release signing: the key and its passwords never go in the repo.
+/keystore.properties
+*.jks
+*.keystore
 app/build/
 app/release/
 
