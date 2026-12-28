@@ -8,6 +8,12 @@ only tested it on a Samsung phone running Android 16.
 
 ![Unplugg: the home screen with a clock and three pinned apps, beside the Features list](docs/screenshot.webp)
 
+<p>
+  <img src="docs/screenshots/home.webp" width="240" alt="Home screen with the clock before any app is pinned">
+  <img src="docs/screenshots/features.webp" width="240" alt="Features list">
+  <img src="docs/screenshots/setup.webp" width="240" alt="Setup screen listing the permissions">
+</p>
+
 ## What it does
 
 ### Home
@@ -97,6 +103,19 @@ Then set Unplugg as your home app: Settings → Apps → Default apps → Home a
 ---
 
 `tools/setup-device.ps1` (PowerShell) sets the grants that ADB can set.
+
+## Install a release APK
+
+Releases are published by pushing a `v*` tag that matches `versionName`. Play Protect may block an
+APK opened from a browser, Drive or a file manager because Unplugg asks for accessibility and
+notification access. Installing over USB normally works:
+
+```bash
+adb install unplugg-v1.0.apk
+```
+
+Then grant the permissions listed above. A debug build has a different signature, so uninstall it
+first; that erases its data.
 
 ## Tests
 
